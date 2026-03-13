@@ -1,0 +1,11 @@
+{
+    "name": "rbnhoodx/stock-ledger",
+    "description": "Warehouse inventory movement tracker",
+    "type": "project",
+    "require": {
+        "php": ">=8.3"
+    },
+    "autoload": {
+        "classmap": ["src/", "utils/", "reports/", "storage/"]
+    }
+}
